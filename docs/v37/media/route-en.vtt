@@ -1,0 +1,644 @@
+WEBVTT
+
+00:00.000 --> 00:07.533
+How does a blank silicon wafer become a map of tested chips?
+Let's follow one research route from start to finish.
+
+00:07.600 --> 00:14.200
+Intel's Cannon Lake provides architectural context. The route
+and controls belong to this study.
+
+00:14.267 --> 00:21.867
+Each station passes its output to the next. Watch the cross
+section change, and look for fifteen highlighted control points.
+
+00:21.933 --> 00:27.000
+Establish the incoming wafer state and lot identity for
+traceability.
+
+00:27.067 --> 00:32.400
+Grow a protective oxide interface before the masking steps.
+
+00:32.467 --> 00:38.000
+Define alignment marks in resist to provide a common coordinate
+system for later exposures.
+
+00:38.067 --> 00:43.600
+Transfer the marks into the underlying material so they remain
+readable after stripping.
+
+00:43.667 --> 00:48.133
+Expose the deep N-well implant region while masking nearby
+regions.
+
+00:48.200 --> 00:53.467
+Implant dopants through the opening to establish the deep
+concentration profile before annealing.
+
+00:53.533 --> 00:59.400
+Define the well masks so the correct implant species can be used
+in each region.
+
+00:59.467 --> 01:04.200
+Introduce dopants into the designated wells to establish their
+initial depth profiles.
+
+01:04.267 --> 01:08.800
+Modify the local doping profile to suppress transistor punch-
+through.
+
+01:08.867 --> 01:13.533
+Activate implanted dopants while tracking how the thermal budget
+shifts junction depth.
+
+01:13.600 --> 01:18.533
+Build the multilayer stack used to transfer the mandrel pattern.
+
+01:18.600 --> 01:24.000
+Define mandrel pitch and width in resist before spacer
+multiplication.
+
+01:24.067 --> 01:29.200
+Transfer the exposed pattern into the mandrel material to create
+sidewalls.
+
+01:29.267 --> 01:34.733
+Coat the mandrel top, base and sidewalls. Film thickness sets
+the first spacer width.
+
+01:34.800 --> 01:39.667
+Remove horizontal film by directional etching while retaining
+the sidewall material.
+
+01:39.733 --> 01:44.800
+Coat the first-round template to prepare the second set of finer
+lines.
+
+01:44.867 --> 01:49.533
+Clear the horizontal portions of the second film and retain its
+sidewalls.
+
+01:49.600 --> 01:53.733
+Transfer the dense lines from multi-patterning into the
+underlying mask.
+
+01:53.800 --> 01:58.400
+Define where continuous fin lines should end.
+
+01:58.467 --> 02:03.067
+Remove designated line segments through the cut mask.
+
+02:03.133 --> 02:07.867
+Transfer the patterned mask into silicon to establish fin height
+and sidewall shape.
+
+02:07.933 --> 02:13.533
+Measure fin height, width or sidewall profile to assess pattern
+transfer.
+
+02:13.600 --> 02:18.800
+Remove resist and etch residues before they are buried by the
+isolation fill.
+
+02:18.867 --> 02:23.533
+Form a liner at the fin and trench interfaces before isolation
+fill.
+
+02:23.600 --> 02:27.733
+Fill the isolation trenches between fins with dielectric
+material.
+
+02:27.800 --> 02:32.333
+Densify the fill by heat treatment and track shrinkage and
+topography.
+
+02:32.400 --> 02:36.867
+Polish excess trench fill and control endpoint and surface step
+height.
+
+02:36.933 --> 02:41.067
+Remove the temporary hard mask before controlled fin reveal.
+
+02:41.133 --> 02:47.000
+Recess the isolation oxide to expose a controlled fin height.
+
+02:47.067 --> 02:52.200
+Measure the height difference between fin tops and the
+surrounding isolation surface.
+
+02:52.267 --> 02:55.800
+Grow an oxide for regions that need a thicker dielectric.
+
+02:55.867 --> 03:00.533
+Protect the I/O area so the core can be processed separately.
+
+03:00.600 --> 03:06.000
+Selectively remove the thick oxide from the exposed core while
+preserving protected areas.
+
+03:06.067 --> 03:10.933
+Remove resist and surface residue before rebuilding the core
+dielectric interface.
+
+03:11.000 --> 03:15.667
+Grow a temporary dielectric between the dummy gate and the
+underlying structure.
+
+03:15.733 --> 03:19.933
+Deposit the material to be patterned and later replaced.
+
+03:20.000 --> 03:24.467
+Flatten the dummy-gate film to prepare a uniform patterning
+surface.
+
+03:24.533 --> 03:29.200
+Deposit a durable mask for gate etching and limit resist
+consumption.
+
+03:29.267 --> 03:34.067
+Expose the dummy-gate lines that cross the fins to set gate
+position and width.
+
+03:34.133 --> 03:39.267
+Etch the dummy gate through its mask to establish the edges of
+adjacent structures.
+
+03:39.333 --> 03:44.333
+Measure the dummy-gate critical dimension and investigate
+exposure or etch bias.
+
+03:44.400 --> 03:48.400
+Define where neighboring gate lines must be separated.
+
+03:48.467 --> 03:52.800
+Remove exposed gate line segments to create the required breaks.
+
+03:52.867 --> 03:57.267
+Coat dummy-gate sidewalls and top surfaces before spacer
+patterning.
+
+03:57.333 --> 04:03.133
+Clear horizontal film and retain sidewall spacers to set gate-
+to-source/drain spacing.
+
+04:03.200 --> 04:08.067
+Check spacer width and uniformity before processing the adjacent
+structures.
+
+04:08.133 --> 04:13.133
+Select the NMOS source/drain region and protect the rest.
+
+04:13.200 --> 04:17.400
+Etch recesses for NMOS source/drain epitaxy.
+
+04:17.467 --> 04:22.600
+Remove native oxide and residue to prepare exposed crystal
+surfaces for selective growth.
+
+04:22.667 --> 04:28.333
+Grow source/drain material on exposed crystal surfaces and
+inspect fill and shape.
+
+04:28.400 --> 04:34.400
+Define PMOS openings. Recess etch and cleaning occur in the next
+two stations.
+
+04:34.467 --> 04:39.600
+Etch the exposed PMOS source/drain regions to create room for
+epitaxial growth.
+
+04:39.667 --> 04:45.200
+Remove oxide and residue from PMOS recess surfaces before
+growth.
+
+04:45.267 --> 04:50.333
+Grow PMOS source/drain material and check geometry and defects.
+
+04:50.400 --> 04:55.467
+Increase dopant activation while limiting diffusion-driven
+junction shift.
+
+04:55.533 --> 05:00.800
+Use sheet resistance to assess conductivity after activation
+alongside other measurements.
+
+05:00.867 --> 05:05.867
+Deposit an etch-stop layer to define the stopping interface for
+later contact holes.
+
+05:05.933 --> 05:09.867
+Fill the space between devices with the first surrounding
+dielectric.
+
+05:09.933 --> 05:14.467
+Heat-treat the dielectric and monitor shrinkage.
+
+05:14.533 --> 05:18.467
+Remove excess dielectric until the dummy-gate tops are exposed.
+
+05:18.533 --> 05:23.600
+Remove the dummy material and preserve surrounding spacers to
+form replacement-gate cavities.
+
+05:23.667 --> 05:28.000
+Mask the wafer so the temporary dielectric can be removed from
+the core only.
+
+05:28.067 --> 05:33.200
+Selectively remove the temporary core dielectric before
+rebuilding the interface.
+
+05:33.267 --> 05:38.067
+Grow a thin interface layer on the exposed channel before the
+gate dielectric.
+
+05:38.133 --> 05:43.333
+Deposit the high-permittivity gate dielectric and monitor
+thickness and interface metrics.
+
+05:43.400 --> 05:48.000
+Form the P-type metal layer used to tune the gate work function.
+
+05:48.067 --> 05:52.000
+Define where the previously deposited work-function metal will
+be removed.
+
+05:52.067 --> 05:57.200
+Remove the metal in exposed regions while protecting areas that
+retain the P-type stack.
+
+05:57.267 --> 06:02.667
+Form the N-type tuning layer and track its uniformity.
+
+06:02.733 --> 06:07.467
+Add a barrier and metal fill to complete the conductive
+replacement-gate stack.
+
+06:07.533 --> 06:12.667
+Remove excess gate metal and electrically separate neighboring
+gate structures.
+
+06:12.733 --> 06:17.933
+Measure gate top height relative to surrounding dielectric and
+locate polishing variations.
+
+06:18.000 --> 06:23.000
+Recess the metal gate by a controlled amount to make room for a
+protective dielectric cap.
+
+06:23.067 --> 06:28.200
+Fill the recess with dielectric to protect the gate during self-
+aligned contact processing.
+
+06:28.267 --> 06:33.533
+Clear excess cap material while retaining the dielectric cap
+inside the gate recess.
+
+06:33.600 --> 06:38.933
+Deposit a dielectric for subsequent source/drain and other
+contact openings.
+
+06:39.000 --> 06:43.667
+Define contact-hole locations in resist and check alignment to
+the targets.
+
+06:43.733 --> 06:48.800
+Transfer contact holes into the dielectric and track hole depth
+and sidewall shape.
+
+06:48.867 --> 06:53.667
+Selectively open the stop layer at the hole bottom to expose the
+contact target.
+
+06:53.733 --> 06:58.333
+Remove contact-bottom residue and oxide before metallization.
+
+06:58.400 --> 07:02.733
+Add the metal that will react with silicon to form a low-
+resistance contact.
+
+07:02.800 --> 07:08.067
+Drive the metal-silicon reaction by heat and track resistance
+and silicon consumption.
+
+07:08.133 --> 07:13.400
+Line the contact hole to limit interdiffusion between the fill
+and surrounding materials.
+
+07:13.467 --> 07:17.933
+Fill the contact hole with a conductor and check for voids or
+seams.
+
+07:18.000 --> 07:22.667
+Remove excess contact metal to isolate neighboring contacts.
+
+07:22.733 --> 07:27.733
+Inspect contact regions and trace anomalies to etch, clean or
+fill.
+
+07:27.800 --> 07:32.600
+Define the gate-contact location and align it with the buried
+gate.
+
+07:32.667 --> 07:37.133
+Open the dielectric cap over the target gate so a plug can reach
+it.
+
+07:37.200 --> 07:41.067
+Clear the designated contact cap before plug fill.
+
+07:41.133 --> 07:45.067
+Fill the opening with a conductor to connect to the target
+below.
+
+07:45.133 --> 07:49.200
+Remove excess plug metal so neighboring plugs remain isolated.
+
+07:49.267 --> 07:53.800
+Deposit the insulator that will contain the local M0 wiring.
+
+07:53.867 --> 07:58.733
+Define M0 wire locations and check alignment to the underlying
+contacts.
+
+07:58.800 --> 08:02.333
+Etch cavities for the M0 conductors.
+
+08:02.400 --> 08:07.000
+Form the conductive material inside the local wiring pattern.
+
+08:07.067 --> 08:12.200
+Clear surface metal and leave isolated conductors in the
+insulating layer.
+
+08:12.267 --> 08:16.733
+Define openings aligned to the M0 wires.
+
+08:16.800 --> 08:21.000
+Transfer the via pattern and expose the M0 conductive surface.
+
+08:21.067 --> 08:25.933
+Fill the vias to connect M0 to the metal level above.
+
+08:26.000 --> 08:30.067
+Form a protective interface for the M1 pattern transfer.
+
+08:30.133 --> 08:34.333
+Deposit the insulating material for M1 trenches and vias.
+
+08:34.400 --> 08:38.600
+Build a hard-mask stack that withstands the multi-step M1 etch.
+
+08:38.667 --> 08:42.667
+Define M1 horizontal line locations and widths.
+
+08:42.733 --> 08:47.000
+Transfer the horizontal M1 pattern into the dielectric as
+trenches.
+
+08:47.067 --> 08:51.267
+Define the vertical connection locations and align them to the
+lower level.
+
+08:51.333 --> 08:55.467
+Etch the vertical via opening down to the underlying conductor.
+
+08:55.533 --> 09:00.933
+Coat the cavity walls to contain copper and prepare a fill
+interface.
+
+09:01.000 --> 09:05.067
+Form a conductive seed layer for electroplating.
+
+09:05.133 --> 09:09.800
+Fill the M1 cavities with copper and track voids and surface
+overburden.
+
+09:09.867 --> 09:14.933
+Polish away excess copper to isolate wires and check dishing and
+dielectric erosion.
+
+09:15.000 --> 09:19.200
+Protect the lower layer and provide the stop interface for M2
+etching.
+
+09:19.267 --> 09:23.800
+Deposit the insulating layer for M2 trenches and vias.
+
+09:23.867 --> 09:27.400
+Build the mask stack for M2 pattern transfer.
+
+09:27.467 --> 09:31.667
+Define the M2 wiring pattern and check relative position and
+width.
+
+09:31.733 --> 09:35.733
+Etch the horizontal M2 trench cavities.
+
+09:35.800 --> 09:39.733
+Align the vertical M2 openings to the M1 wires below.
+
+09:39.800 --> 09:43.333
+Etch the vias and expose the lower metal for connection.
+
+09:43.400 --> 09:48.067
+Line the M2 cavities to improve the interface and limit
+diffusion.
+
+09:48.133 --> 09:52.400
+Establish a continuous conductive surface for M2 electroplating.
+
+09:52.467 --> 09:57.200
+Plate copper into the M2 trenches and vias, leaving removable
+overburden.
+
+09:57.267 --> 10:02.067
+Remove excess surface metal and check wire isolation and surface
+planarity.
+
+10:02.133 --> 10:07.067
+Build the cap and dielectric for the representative upper
+interconnect layer M6.
+
+10:07.133 --> 10:10.667
+Define M6 trench and via locations.
+
+10:10.733 --> 10:15.467
+Etch cavities for horizontal and vertical M6 connections.
+
+10:15.533 --> 10:19.933
+Represent the barrier, conductive seed and copper fill as one
+station.
+
+10:20.000 --> 10:24.467
+Polish M6 copper to endpoint and expose the surrounding
+dielectric.
+
+10:24.533 --> 10:28.867
+Deposit a cap over the planarized M6 metal and dielectric.
+
+10:28.933 --> 10:33.133
+Deposit a thick dielectric for the representative top metal
+layer.
+
+10:33.200 --> 10:37.600
+Define the horizontal wire and vertical via openings for TM0.
+
+10:37.667 --> 10:42.267
+Transfer the pattern into the thick TM0 dielectric.
+
+10:42.333 --> 10:47.400
+Represent the barrier, seed and copper fill for top-level
+routing as one station.
+
+10:47.467 --> 10:51.733
+Clear the copper overburden and flatten the metal and dielectric
+surface.
+
+10:51.800 --> 10:56.267
+Protect the planarized top metal with a cap.
+
+10:56.333 --> 11:00.800
+Protect the top interconnect against subsequent environmental
+exposure.
+
+11:00.867 --> 11:04.533
+Define where contact openings through the passivation are
+needed.
+
+11:04.600 --> 11:08.867
+Open the passivation and expose the target metal.
+
+11:08.933 --> 11:13.600
+Place a barrier at the pad interface to limit interdiffusion.
+
+11:13.667 --> 11:17.200
+Deposit aluminum for the external connection surface.
+
+11:17.267 --> 11:21.867
+Define the aluminum pad size and position in resist.
+
+11:21.933 --> 11:26.333
+Protect the pad surroundings and top wiring with a second
+passivation layer.
+
+11:26.400 --> 11:30.867
+Form an organic protective coating on the wafer surface.
+
+11:30.933 --> 11:35.933
+Define the window where probing or external connection will
+contact the pad.
+
+11:36.000 --> 11:40.067
+Remove material inside the window while protecting nearby
+surfaces.
+
+11:40.133 --> 11:45.067
+Identify the test structures and probe positions for traceable
+acceptance checks.
+
+11:45.133 --> 11:49.800
+Measure electrical transistor parameters and compare them with
+expected behavior.
+
+11:49.867 --> 11:55.733
+Measure line and contact resistance to locate interconnect or
+contact anomalies.
+
+11:55.800 --> 12:01.200
+Measure dielectric-related capacitance and leakage to assess
+isolation and coupling.
+
+12:01.267 --> 12:05.667
+Classify the wafer using the recorded measurements and research
+criteria.
+
+12:05.733 --> 12:10.467
+Probe selected die sites and retain their coordinates,
+conditions and results.
+
+12:10.533 --> 12:15.600
+Map electrical outcomes and bins back to die coordinates for
+analysis.
+
+12:15.667 --> 12:21.467
+Each row records one station calculation. Two complete passes
+account for three hundred rows per design.
+
+12:21.533 --> 12:27.733
+At each key station, fourteen random trials and ten Bayesian
+trials share the same incoming state.
+
+12:27.800 --> 12:35.067
+That gives six hundred sixty rows per design. Across five
+worlds, the main table holds six point six million rows.
+
+12:35.133 --> 12:42.333
+The proposed pilot adds three hundred calls for a shared
+specification, or fifteen hundred for separate calibrations.
+
+12:42.400 --> 12:49.600
+For both etch gases, match electrode waveforms, particle fluxes
+and ion energy spectra under the same conditions.
+
+12:49.667 --> 12:56.800
+At two hundred ten seconds, we see surface relief. At three
+hundred seconds, only a provisional one-sided criterion is
+available.
+
+12:56.867 --> 13:04.133
+On the Mac, check the columns, station order and row counts.
+Review the first design before approving full generation.
+
+13:04.200 --> 13:11.067
+The recipient checks the archive, host and file hashes,
+recomputes the drill results and verifies both signatures.
+
+13:11.133 --> 13:17.800
+First check table integrity, independent physical evidence,
+state continuity and coverage across conditions.
+
+13:17.867 --> 13:23.867
+Then check data provenance, task performance, scoring
+reliability and independent reproduction.
+
+13:23.933 --> 13:31.533
+Nearly three million state transitions matched. This confirms
+internal consistency. Physical accuracy still needs separate
+evidence.
+
+13:31.600 --> 13:39.533
+Keep each design in one split. Exclude future states, losses and
+measurements unavailable at prediction time.
+
+13:39.600 --> 13:46.733
+A uses reference settings. B minimizes average loss. C targets
+the largest world mean.
+
+13:46.800 --> 13:54.067
+Share each station disturbance across policies. Add up the
+squared output states over all one hundred fifty stations.
+
+13:54.133 --> 14:01.733
+Average the three fresh runs within each design first. Keep the
+archived run separate.
+
+14:01.800 --> 14:09.000
+When we select controls on four worlds at a time, A has the
+lowest average loss across the five tests.
+
+14:09.067 --> 14:15.667
+With fixed settings from all five training worlds, B cuts
+average loss by about four percent relative to A.
+
+14:15.733 --> 14:23.133
+If the worst world matters most, choose C. In world five, it
+beats B by about four and a half percent.
+
+14:23.200 --> 14:30.467
+These rankings describe synthetic loss. Yield, electrical
+performance and reliability still need independent measurements.
+
+14:30.533 --> 14:37.267
+Search for a station, filter the key steps, then switch between
+the two scoring views to test your interpretation.

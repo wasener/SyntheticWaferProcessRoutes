@@ -1,0 +1,10 @@
+#routeFilm{display:block;width:100%;aspect-ratio:16/9;background:#0a1930;border-radius:10px;scroll-margin:10px}
+#routeFilm::cue{font-size:85%;background:rgba(5,15,28,.88)}
+.movieBar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:12px;color:#16584f;font-size:15px}
+.movieBar button{font:inherit;white-space:nowrap;background:#006c5d;color:white;border:0;border-radius:9px;padding:9px 14px;cursor:pointer}
+.review{border-left:4px solid #cd7720;background:#fff6e7;padding:12px 16px;color:#573711;font-size:15px;margin-top:14px}
+.review p{margin:6px 0}.review details{background:transparent;padding:0;margin-top:6px}.review li{margin-bottom:12px}.review ol{padding-left:22px}
+.stamp{white-space:nowrap;color:#006858;font-size:.87em;margin-left:12px;font-variant-numeric:tabular-nums}
+.linkPlay{display:block;color:#13584d}.station[open]{outline:2px solid #67b4a8}.station summary{scroll-margin:24px}
+@media(max-width:600px){#film{padding:14px}.movieBar{font-size:13px}.review{padding:10px}.station summary{line-height:1.65}}
+
